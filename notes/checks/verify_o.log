@@ -1,0 +1,17 @@
+surface bounds 109 117 fixed 236 core 65 root (4, 9)
+surviving cuboid (4, 16, 8) 112 ((3, 9, 0), -3, 1, 2)
+placements 0 tested 13
+surviving cuboid (10, 8, 8) 112 ((1, 1, 0), -3, 1, 2)
+O match True
+placements 1 tested 16
+surviving cuboid (14, 12, 2) 110 ((3, 5, 0), -3, 1, 2)
+placements 0 tested 10
+surviving cuboid (16, 6, 6) 114 ((3, 1, 0), -3, 1, 2)
+placements 0 tested 2
+surviving cuboid (16, 6, 6) 114 ((3, 3, 0), -3, 1, 2)
+placements 0 tested 2
+surviving cuboid (16, 8, 4) 112 ((3, 1, 0), -3, 1, 2)
+placements 0 tested 2
+surviving cuboid (16, 8, 4) 112 ((3, 3, 0), -3, 1, 2)
+placements 0 tested 2
+checked 892 possible starts 7
